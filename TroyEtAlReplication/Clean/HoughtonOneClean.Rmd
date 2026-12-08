@@ -1,0 +1,50 @@
+---
+title: "HoughtonOneClean"
+author: "Ashley_Halterman"
+date: "2026-12-03"
+output: html_document
+---
+```{r}
+library(readxl)
+HoughtonOneClean <- read_excel("Replication_  _Emotion Regulation is More Beneficial for People From Lower Than From Higher Socioeconomic Status” (Responses).xlsx")
+
+```
+
+```{r}
+library(data.table)
+library(tidyr)
+library(car)
+library(dplyr)
+
+setnames(HoughtonOneClean, old= c("Age", "Gender", "Race", "Ethnicity", "How high is your current Annual Family Income?", "CRA1_When I really want to, I am very capable of controlling my emotions by changing the way I think about the situation I'm in.", "CRA2_When I really want to, I am very capable of changing what I'm thinking about when I want to feel less negative emotion (such as sadness or anger).", "CRA3_When I really want to, I am very capable of making myself think about a stressful situation in a way that helps me stay calm.", "CRA4_When I really want to, I am very capable of changing the way I'm thinking about a situation when I want to feel less negative emotion.", "CRA5_When I really want to, I am very capable of changing what I'm thinking about when I want to feel more positive emotion (such as joy or amusement).", "CRA6_When I really want to, I am very capable of changing the way I am thinking about a situation that is likely to make me feel strong emotions.", "CRA7_When I really want to, I am very capable of reconsidering what relevance the situation really has for me if a situation is likely to make me upset.", "CRA8_When I really want to, I am very capable of changing the way I'm thinking about a situation when I want to feel more positive emotion.", "ERQ1_When I want to feel more positive emotion (such as joy or amusement), I change what I’m thinking about.", "ERQ2_When I want to feel less negative emotion (such as sadness or anger), I change what I’m thinking about.", "ERQ3_When I’m faced with a stressful situation, I make myself think about it in a way that helps me stay calm.", "ERQ4_When I want to feel more positive emotion, I change the way I’m thinking about the situation.", "ERQ5_I control my emotions by changing the way I think about the situation I’m in.", "ERQ6_When I want to feel less negative emotion, I change the way I’m thinking about the situation.", "DS1_I felt depressed.", "DS2_My sleep was restless.", "DS3_I felt lonely.", "DS4_I had crying spells.", "DS5_I could not \"get going.\"", "PSS1_In the past two years, how often have you felt that you were unable to control the important things in your life?", "PSS2_In the past two years, how often have you felt confident about your ability to handle your personal problems?", "PSS3_In the past two years, how often have you felt that things were going your way?", "PSS4_In the past two years, how often have you felt difficulties were piling up so high that you could not overcome them?"), new= c("age", "gender", "race", "ethnicity", "ses", "CRA1", "CRA2", "CRA3", "CRA4", "CRA5", "CRA6", "CRA7", "CRA8", "ERQ1", "ERQ2", "ERQ3", "ERQ4", "ERQ5", "ERQ6", "CESD1", "CESD2", "CESD3", "CESD4", "CESD5", "PSS1", "PSS2", "PSS3", "PSS4"))
+
+HoughtonOneClean<- HoughtonOneClean %>% select(-c(`Timestamp`, `In uncertain times, I usually expect the best.`, `It's easy for me to relax.`, `If something can go wrong with me, it will.`, `I'm always optimistic about my future.`, `I enjoy my friends a lot.`, `It's important for me to keep busy.`, `I hardly ever expect things to go my way.`, `i don't get upset too easily.`, `I rarely count on good things happening to me.`, `Overall, I expect more good things to happen to me than bad.`)) 
+
+HoughtonOneClean$gender<- as.factor(HoughtonOneClean$gender)
+HoughtonOneClean$race<- as.factor(HoughtonOneClean$race)
+HoughtonOneClean$ses<- as.factor(HoughtonOneClean$ses)
+
+HoughtonOneClean$ses<-factor(HoughtonOneClean$ses, levels = c("$10,000 or below", "$10,001 - $20,000", "$20,001 - $30,000", "$30,001 - $40,000", "$40,001 - $50,000", "$50,001 - $60,000", "$60,001 - $70,000", "$70,001 - $80,000", "$80,001 - $90,000", "$90,001 - $100,000", "$100,001 - $200,000", "Above $200,000"), labels = c("1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"))
+
+HoughtonOneClean$location<- "Houghton, MI"
+```
+
+
+```{r}
+HoughtonOneClean$averageCRA <- rowMeans(HoughtonOneClean[6:13], na.rm = FALSE)
+HoughtonOneClean$averageERQ <- rowMeans(HoughtonOneClean[14:19], na.rm=FALSE)
+HoughtonOneClean$sumCESD <- rowSums(HoughtonOneClean[20:24], na.rm=FALSE)
+```
+
+```{r}
+HoughtonOneClean$PSS2 <- car::recode(HoughtonOneClean$PSS2, recodes = "'1'=5; '2'=4; '3'=3; '4'=2; '5'=1")
+HoughtonOneClean$PSS4 <- car::recode(HoughtonOneClean$PSS2, recodes = "'1'=5; '2'=4; '3'=3; '4'=2; '5'=1")
+HoughtonOneClean$averagePSS <- rowMeans(HoughtonOneClean[25:28], na.rm=FALSE)
+```
+
+Export clean data to new csv
+```{r}
+library(readr)
+
+write_csv(HoughtonOneClean, "HoughtonOneClean.csv")
+```

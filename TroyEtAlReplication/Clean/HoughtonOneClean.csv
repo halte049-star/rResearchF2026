@@ -1,0 +1,106 @@
+age,gender,race,ethnicity,ses,CRA1,CRA2,CRA3,CRA4,CRA5,CRA6,CRA7,CRA8,ERQ1,ERQ2,ERQ3,ERQ4,ERQ5,ERQ6,CESD1,CESD2,CESD3,CESD4,CESD5,PSS1,PSS2,PSS3,PSS4,location,averageCRA,averageERQ,sumCESD,averagePSS
+21,Female,Caucasian,Non-Hispanic/Latino,5,4,3,4,4,4,3,5,2,6,4,5,6,5,3,1,1,1,1,1,4,2,4,4,"Houghton, MI",3.625,4.833333333333333,5,3.5
+19,Female,Other,Non-Hispanic/Latino,2,6,7,6,7,6,6,5,5,6,6,5,5,7,6,0,1,0,0,0,2,2,3,4,"Houghton, MI",6,5.833333333333333,1,2.75
+20,Female,Caucasian,Non-Hispanic/Latino,4,6,6,6,6,6,6,6,6,5,5,5,5,4,5,0,2,1,1,1,3,3,3,3,"Houghton, MI",6,4.833333333333333,5,3
+25,Male,Caucasian,Non-Hispanic/Latino,3,5,3,5,3,3,5,5,3,3,3,5,5,5,5,3,2,3,0,3,2,2,2,4,"Houghton, MI",4,4.333333333333333,11,2.5
+21,Male,Other,Multiple Ethnicities,10,3,3,3,2,1,2,5,3,5,3,3,3,3,3,1,3,1,1,3,4,3,2,3,"Houghton, MI",2.75,3.3333333333333335,9,3
+20,Female,Caucasian,Non-Hispanic/Latino,7,7,6,5,7,6,6,7,6,6,5,5,7,5,7,1,2,1,0,1,4,3,4,3,"Houghton, MI",6.25,5.833333333333333,5,3.5
+21,Female,Caucasian,Non-Hispanic/Latino,6,5,3,5,3,4,5,2,5,4,5,3,4,3,4,3,0,2,0,1,2,4,3,2,"Houghton, MI",4,3.8333333333333335,6,2.75
+19,Female,Caucasian,Non-Hispanic/Latino,6,3,3,6,5,2,3,5,3,6,5,5,5,5,3,1,2,2,0,1,2,3,3,3,"Houghton, MI",3.75,4.833333333333333,6,2.75
+19,Female,African American,Prefer not to say,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,0,3,1,1,3,4,1,2,"Houghton, MI",4,4,8,2.5
+19,Female,Caucasian,Multiple Ethnicities,10,5,4,6,5,6,5,5,5,5,5,6,6,6,6,1,1,2,0,0,2,3,4,3,"Houghton, MI",5.125,5.666666666666667,4,3
+19,Female,Caucasian,Non-Hispanic/Latino,5,5,3,5,4,3,3,6,4,5,5,6,4,5,6,0,0,1,0,0,1,2,4,4,"Houghton, MI",4.125,5.166666666666667,1,2.75
+20,Male,Other,Prefer not to say,3,6,6,2,6,6,7,6,6,6,6,6,6,6,6,1,1,1,0,1,3,2,4,4,"Houghton, MI",5.625,6,4,3.25
+21,Male,Other,Multiple Ethnicities,1,3,1,5,4,5,2,6,6,5,6,7,3,6,3,0,1,3,0,1,3,2,2,4,"Houghton, MI",4,5,5,2.75
+21,Male,Other,Prefer not to say,3,5,5,6,6,4,7,7,5,4,5,7,5,5,5,2,2,0,0,0,3,3,2,3,"Houghton, MI",5.625,5.166666666666667,4,2.75
+19,Male,Other,Non-Hispanic/Latino,3,5,4,5,4,4,4,5,5,5,4,6,5,4,4,3,2,3,3,2,4,3,2,3,"Houghton, MI",4.5,4.666666666666667,13,3
+20,Male,Other,Prefer not to say,3,4,7,5,6,7,5,5,6,4,5,7,5,5,6,0,0,2,0,1,3,3,4,3,"Houghton, MI",5.625,5.333333333333333,3,3.25
+22,Female,Caucasian,Non-Hispanic/Latino,6,3,2,5,2,3,4,5,3,5,4,6,5,5,5,2,2,1,2,1,4,2,4,4,"Houghton, MI",3.375,5,8,3.5
+21,Male,Caucasian,Non-Hispanic/Latino,6,7,5,7,6,6,7,7,6,7,6,7,7,7,7,2,0,0,0,0,3,2,2,4,"Houghton, MI",6.375,6.833333333333333,2,2.75
+20,Female,Caucasian,Non-Hispanic/Latino,5,6,5,6,4,5,7,7,5,3,5,5,5,5,6,1,2,2,1,1,4,3,3,3,"Houghton, MI",5.625,4.833333333333333,7,3.25
+23,Male,Caucasian,Non-Hispanic/Latino,1,6,5,6,4,6,5,5,5,5,5,6,6,5,5,0,1,1,0,1,3,2,4,4,"Houghton, MI",5.25,5.333333333333333,3,3.25
+20,Female,Caucasian,Non-Hispanic/Latino,6,6,3,4,3,4,5,5,5,6,3,6,6,3,6,1,2,1,0,2,4,3,3,3,"Houghton, MI",4.375,5,6,3.25
+26,Female,Other,Multiple Ethnicities,1,2,2,2,2,6,6,6,2,6,6,3,6,6,6,2,1,3,2,2,2,2,4,4,"Houghton, MI",3.5,5.5,10,3
+19,Female,Other,Prefer not to say,NA,4,4,4,5,5,4,4,4,4,4,4,4,4,4,1,1,2,2,1,3,3,3,3,"Houghton, MI",4.25,4,7,3
+47,Female,Caucasian,Non-Hispanic/Latino,11,7,7,7,7,7,6,6,7,7,7,7,7,7,7,0,0,0,0,0,1,1,5,5,"Houghton, MI",6.75,7,0,3
+21,Female,Other,Prefer not to say,1,6,5,1,7,7,4,6,6,7,7,7,7,7,7,1,1,2,3,2,5,1,3,5,"Houghton, MI",5.25,7,9,3.5
+20,Male,Other,Prefer not to say,1,5,4,3,NA,NA,5,3,4,3,3,5,4,2,3,2,3,2,0,1,4,2,2,4,"Houghton, MI",NA,3.3333333333333335,8,3
+23,Female,Other,Hispanic/Latino,1,7,4,7,7,7,3,4,4,6,6,6,7,5,5,0,1,0,0,0,3,2,3,4,"Houghton, MI",5.375,5.833333333333333,1,3
+20,Female,Other,Multiple Ethnicities,1,3,5,3,4,4,5,3,4,2,3,3,5,6,4,1,2,2,2,1,2,4,2,2,"Houghton, MI",3.875,3.8333333333333335,8,2.5
+18,Female,Other,Prefer not to say,1,3,3,3,3,5,3,3,5,6,3,4,6,5,3,1,0,1,1,1,2,4,4,2,"Houghton, MI",3.5,4.5,4,3
+18,Female,Prefer Not to Say,Prefer not to say,4,1,5,2,3,1,5,5,5,3,1,3,1,1,1,2,0,3,2,1,4,4,2,2,"Houghton, MI",3.375,1.6666666666666667,8,3
+18,Female,Caucasian,Prefer not to say,6,5,5,5,5,6,3,6,6,5,4,6,7,6,6,1,0,0,0,1,4,4,4,2,"Houghton, MI",5.125,5.666666666666667,2,3.5
+18,Female,Other,Non-Hispanic/Latino,1,5,5,3,5,6,5,4,5,7,7,7,7,7,4,1,0,0,1,1,4,3,4,3,"Houghton, MI",4.75,6.5,3,3.5
+22,Female,Caucasian,Non-Hispanic/Latino,10,3,3,5,5,5,2,5,3,3,2,5,4,3,3,1,1,1,0,1,4,2,3,4,"Houghton, MI",3.875,3.3333333333333335,4,3.25
+19,Female,Caucasian,Non-Hispanic/Latino,11,2,4,6,5,3,5,6,4,5,7,7,7,2,5,0,0,1,1,2,4,2,5,4,"Houghton, MI",4.375,5.5,4,3.75
+19,Female,Other,Multiple Ethnicities,2,7,4,4,7,7,6,4,7,7,7,7,7,7,7,1,0,1,0,1,3,3,4,3,"Houghton, MI",5.75,7,3,3.25
+18,Female,African American,Prefer not to say,2,2,5,1,4,6,1,5,5,6,2,3,2,5,6,2,1,1,1,2,4,4,3,2,"Houghton, MI",3.625,4,7,3.25
+19,Male,Other,Prefer not to say,1,5,4,6,5,5,4,5,4,4,4,6,5,5,5,0,1,0,0,0,2,2,3,4,"Houghton, MI",4.75,4.833333333333333,1,2.75
+28,Male,Other,Prefer not to say,1,6,6,2,6,2,6,7,2,2,6,7,2,7,6,0,1,0,0,2,3,1,4,5,"Houghton, MI",4.625,5,3,3.25
+19,Male,Other,Non-Hispanic/Latino,11,3,3,3,2,6,2,1,3,3,3,3,3,3,3,1,1,0,0,3,3,4,4,2,"Houghton, MI",2.875,3,5,3.25
+19,Male,Other,Prefer not to say,1,3,6,5,5,6,5,4,5,6,6,5,5,4,5,1,2,1,0,0,3,2,3,4,"Houghton, MI",4.875,5.166666666666667,4,3
+35,Female,African American,NA,11,5,5,7,5,3,6,7,5,3,3,7,3,5,3,1,1,2,1,0,5,1,4,5,"Houghton, MI",5.375,4,5,3.75
+39,Male,African American,Non-Hispanic/Latino,7,7,6,6,6,6,6,7,6,7,7,7,7,7,7,1,0,1,0,0,5,1,5,5,"Houghton, MI",6.25,7,2,4
+21,Female,Other,Multiple Ethnicities,1,6,2,4,2,5,1,5,3,4,2,2,3,2,2,1,0,2,1,3,1,5,1,1,"Houghton, MI",3.5,2.5,7,2
+20,Female,Other,Prefer not to say,1,4,4,4,5,5,4,4,5,4,4,4,5,5,5,2,2,3,2,2,5,1,5,5,"Houghton, MI",4.375,4.5,11,4
+38,Female,African American,Non-Hispanic/Latino,8,6,6,7,6,6,5,4,6,6,5,7,6,5,5,0,0,1,1,0,1,1,5,5,"Houghton, MI",5.75,5.666666666666667,2,3
+23,Female,African American,Non-Hispanic/Latino,6,5,7,4,3,3,7,6,3,4,3,5,4,7,4,1,1,1,2,1,1,2,3,4,"Houghton, MI",4.75,4.5,6,2.5
+45,Female,Caucasian,Prefer not to say,5,6,6,6,5,6,6,5,5,5,5,6,7,7,5,2,2,1,0,2,5,3,2,3,"Houghton, MI",5.625,5.833333333333333,7,3.25
+16,Female,African American,Prefer not to say,2,6,3,2,4,5,5,1,5,6,5,2,7,7,7,0,1,0,0,0,3,1,4,5,"Houghton, MI",3.875,5.666666666666667,1,3.25
+43,Female,African American,Non-Hispanic/Latino,12,3,3,3,3,3,3,3,3,4,4,4,5,5,4,0,0,0,1,0,2,3,4,3,"Houghton, MI",3,4.333333333333333,1,3
+24,Female,African American,Non-Hispanic/Latino,3,6,7,6,7,5,4,7,6,7,4,5,5,6,5,0,1,1,0,2,2,2,4,4,"Houghton, MI",6,5.333333333333333,4,3
+25,Female,African American,Non-Hispanic/Latino,11,5,5,6,5,6,6,6,6,5,5,7,4,5,6,1,0,1,1,2,3,3,3,3,"Houghton, MI",5.625,5.333333333333333,5,3
+19,Male,Other,NA,NA,3,3,6,5,3,5,3,7,4,4,5,5,5,5,2,3,3,0,2,5,1,3,5,"Houghton, MI",4.375,4.666666666666667,10,3.5
+39,Male,African American,Multiple Ethnicities,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,0,0,0,0,0,5,1,4,5,"Houghton, MI",7,7,0,3.75
+29,Female,African American,Non-Hispanic/Latino,10,6,7,5,6,7,7,7,7,7,7,7,7,7,7,0,1,0,0,1,3,3,3,3,"Houghton, MI",6.5,7,2,3
+20,Female,Other,NA,3,7,4,7,NA,7,7,4,7,7,4,7,7,7,7,0,0,0,0,0,3,2,4,4,"Houghton, MI",NA,6.5,0,3.25
+23,Female,African American,Non-Hispanic/Latino,9,5,4,4,6,5,2,6,5,6,6,5,5,6,5,2,3,3,2,1,4,4,2,2,"Houghton, MI",4.625,5.5,11,3
+54,Female,Caucasian,Non-Hispanic/Latino,12,7,7,7,6,7,6,6,7,6,7,6,6,6,6,0,2,1,0,0,3,2,NA,4,"Houghton, MI",6.625,6.166666666666667,3,NA
+54,Female,Caucasian,Non-Hispanic/Latino,12,5,6,4,5,5,6,5,5,5,5,3,5,5,5,0,2,1,0,0,2,4,4,2,"Houghton, MI",5.125,4.666666666666667,3,3
+33,Female,Caucasian,Non-Hispanic/Latino,11,5,5,3,5,6,6,5,6,6,5,5,5,5,5,0,1,0,0,1,2,2,4,4,"Houghton, MI",5.125,5.166666666666667,2,3
+20,Female,African American,Non-Hispanic/Latino,11,6,7,6,6,5,5,5,6,6,6,6,6,6,6,0,0,0,0,0,3,3,4,3,"Houghton, MI",5.75,6,0,3.25
+20,Female,African American,Non-Hispanic/Latino,8,3,4,2,6,3,5,5,7,4,4,5,6,3,4,1,1,0,0,0,1,2,5,4,"Houghton, MI",4.375,4.333333333333333,2,3
+39,Female,Caucasian,Non-Hispanic/Latino,11,7,6,5,5,5,6,7,6,5,6,5,5,6,6,1,1,0,1,0,2,1,4,5,"Houghton, MI",5.875,5.5,3,3
+29,Female,Other,Non-Hispanic/Latino,6,7,4,2,6,7,3,7,7,7,5,7,4,4,7,2,2,2,0,2,4,1,2,5,"Houghton, MI",5.375,5.666666666666667,8,3
+22,Male,Other,Non-Hispanic/Latino,1,5,6,6,6,6,5,7,6,4,2,6,6,7,5,1,3,1,0,1,3,2,5,4,"Houghton, MI",5.875,5,6,3.5
+21,Male,Other,Multiple Ethnicities,1,5,5,6,6,3,7,4,3,3,5,4,6,6,5,1,0,0,0,0,2,2,1,4,"Houghton, MI",4.875,4.833333333333333,1,2.25
+27,Female,Caucasian,Non-Hispanic/Latino,6,7,6,6,4,6,6,5,6,5,5,4,6,6,6,1,0,2,1,3,2,3,3,3,"Houghton, MI",5.75,5.333333333333333,7,2.75
+49,Female,Other,Multiple Ethnicities,11,7,7,7,6,7,7,7,7,6,6,5,6,6,6,1,2,1,0,1,2,2,4,4,"Houghton, MI",6.875,5.833333333333333,5,3
+26,Female,Caucasian,Non-Hispanic/Latino,6,6,5,2,5,5,3,6,6,5,4,3,5,6,5,0,1,0,0,1,2,2,4,4,"Houghton, MI",4.75,4.666666666666667,2,3
+47,Female,Caucasian,Non-Hispanic/Latino,12,5,4,5,3,5,5,6,5,5,5,5,4,5,5,2,2,3,1,2,3,2,3,4,"Houghton, MI",4.75,4.833333333333333,10,3
+19,Female,Other,Prefer not to say,1,5,4,3,5,2,5,5,4,4,3,3,6,4,6,1,1,3,3,1,3,2,2,4,"Houghton, MI",4.125,4.333333333333333,9,2.75
+35,Female,Caucasian,Non-Hispanic/Latino,11,6,5,6,7,5,6,6,6,5,5,7,5,5,6,0,2,0,0,1,4,3,3,3,"Houghton, MI",5.875,5.5,3,3.25
+21,Female,Caucasian,Non-Hispanic/Latino,11,2,1,1,3,2,3,2,4,5,3,1,2,1,2,2,1,2,2,2,5,4,2,2,"Houghton, MI",2.25,2.3333333333333335,9,3.25
+21,Female,African American,Hispanic/Latino,7,6,5,6,3,3,5,7,5,NA,5,5,4,5,4,0,1,0,1,0,3,2,2,4,"Houghton, MI",5,NA,2,2.75
+27,Female,African American,Non-Hispanic/Latino,6,5,4,5,5,5,5,4,5,5,5,5,5,5,6,1,1,2,2,1,4,3,4,3,"Houghton, MI",4.75,5.166666666666667,7,3.5
+19,Female,Other,Multiple Ethnicities,11,4,3,3,2,5,4,5,3,4,3,5,4,4,4,1,1,1,2,1,5,4,2,2,"Houghton, MI",3.625,4,6,3.25
+21,Female,Caucasian,Non-Hispanic/Latino,11,6,7,7,7,7,7,7,7,5,5,6,6,6,7,1,3,1,1,1,1,2,4,4,"Houghton, MI",6.875,5.833333333333333,7,2.75
+19,Female,Caucasian,Non-Hispanic/Latino,6,5,5,2,4,6,6,6,5,6,5,7,6,5,6,3,1,3,0,2,4,3,3,3,"Houghton, MI",4.875,5.833333333333333,9,3.25
+45,Female,Asian or Pacific Islander,Hispanic/Latino,5,3,1,5,4,7,5,5,7,2,2,4,5,3,6,1,1,2,2,3,5,2,5,4,"Houghton, MI",4.625,3.6666666666666665,9,4
+56,Female,African American,Non-Hispanic/Latino,1,7,1,1,1,1,7,7,1,5,5,3,7,5,7,2,2,3,2,2,3,3,4,3,"Houghton, MI",3.25,5.333333333333333,11,3.25
+20,Female,Caucasian,Non-Hispanic/Latino,10,3,3,6,3,5,6,6,5,7,7,6,6,6,6,1,3,3,0,0,4,2,3,4,"Houghton, MI",4.625,6.333333333333333,7,3.25
+69,Female,Native American or Alaskan Native,Non-Hispanic/Latino,2,3,3,5,4,4,3,4,4,4,5,4,5,4,4,2,3,2,2,2,3,3,2,3,"Houghton, MI",3.75,4.333333333333333,11,2.75
+19,Female,Caucasian,Non-Hispanic/Latino,3,5,5,5,5,6,5,6,5,4,5,6,5,4,5,1,2,1,0,1,4,2,3,4,"Houghton, MI",5.25,4.833333333333333,5,3.25
+67,Female,Caucasian,Non-Hispanic/Latino,5,4,4,2,3,4,1,4,3,5,4,5,4,5,4,1,1,1,1,1,5,3,1,3,"Houghton, MI",3.125,4.5,5,3
+17,Female,Caucasian,NA,11,4,2,2,3,3,4,3,3,3,2,2,3,2,2,2,2,1,1,2,4,3,3,3,"Houghton, MI",3,2.3333333333333335,8,3.25
+19,Female,Caucasian,Non-Hispanic/Latino,11,3,3,6,5,3,5,2,4,6,4,6,3,2,2,0,2,1,0,1,1,2,4,4,"Houghton, MI",3.875,3.8333333333333335,4,2.75
+21,Female,Other,Multiple Ethnicities,9,5,4,3,5,5,5,4,4,4,4,5,5,5,5,1,2,2,2,1,2,3,2,3,"Houghton, MI",4.375,4.666666666666667,8,2.5
+19,Female,Prefer Not to Say,Prefer not to say,6,4,4,5,4,5,5,4,5,5,5,5,5,5,4,2,3,1,3,3,4,4,2,2,"Houghton, MI",4.5,4.833333333333333,12,3
+18,Female,Caucasian,NA,8,4,4,2,3,4,3,5,4,5,4,2,3,3,3,1,1,2,3,2,3,3,3,3,"Houghton, MI",3.625,3.3333333333333335,9,3
+19,Female,Caucasian,Non-Hispanic/Latino,7,4,2,5,3,5,4,6,6,5,5,2,4,4,5,2,3,2,1,2,4,3,3,3,"Houghton, MI",4.375,4.166666666666667,10,3.25
+19,Female,Caucasian,Non-Hispanic/Latino,8,3,4,4,4,4,3,4,5,4,3,5,4,3,4,2,1,1,3,2,3,3,3,3,"Houghton, MI",3.875,3.8333333333333335,9,3
+18,Female,Caucasian,Non-Hispanic/Latino,5,5,5,5,5,6,5,3,6,5,4,5,5,5,4,1,1,1,0,2,4,2,4,4,"Houghton, MI",5,4.666666666666667,5,3.5
+18,Female,Caucasian,Non-Hispanic/Latino,11,6,6,6,6,5,6,7,5,5,3,7,6,3,4,2,1,3,1,1,3,3,3,3,"Houghton, MI",5.875,4.666666666666667,8,3
+36,Female,Caucasian,Non-Hispanic/Latino,4,2,3,3,1,4,2,4,3,3,1,2,1,2,1,0,2,1,0,0,4,3,2,3,"Houghton, MI",2.75,1.6666666666666667,3,3
+66,Female,Caucasian,Non-Hispanic/Latino,8,5,6,6,5,6,5,6,6,6,5,5,5,6,5,0,1,0,0,0,2,2,4,4,"Houghton, MI",5.625,5.333333333333333,1,3
+54,Female,Caucasian,Non-Hispanic/Latino,5,5,5,5,4,6,6,5,6,6,4,5,5,6,6,0,3,2,0,2,4,3,3,3,"Houghton, MI",5.25,5.333333333333333,7,3.25
+19,Female,Other,Non-Hispanic/Latino,3,4,1,1,1,4,4,3,1,1,1,1,1,1,1,2,3,3,3,2,3,4,3,2,"Houghton, MI",2.375,1,13,3
+63,Female,Caucasian,Non-Hispanic/Latino,4,4,7,3,4,4,3,4,4,5,5,6,4,7,4,2,2,0,0,0,1,1,4,5,"Houghton, MI",4.125,5.166666666666667,4,2.75
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Houghton, MI",NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Houghton, MI",NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Houghton, MI",NA,NA,NA,NA
+NA,NA,NA,NA,5,5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Houghton, MI",NA,NA,NA,NA
+NA,NA,NA,NA,2,10,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Houghton, MI",NA,NA,NA,NA
+NA,NA,NA,NA,4,8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Houghton, MI",NA,NA,NA,NA
+NA,NA,NA,NA,3,5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Houghton, MI",NA,NA,NA,NA
+NA,NA,NA,NA,10,4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Houghton, MI",NA,NA,NA,NA

@@ -1,0 +1,76 @@
+---
+title: "ThompsonUniBCClean"
+author: "Ashley_Halterman"
+date: "2026-12-01"
+output: html_document
+---
+```{r}
+library(readr)
+thompsonBC <- read_csv("Troy Et Al replication/Emotions_data_final (3) (1).csv")
+View(thompsonBC)
+```
+Add column for location of study 
+```{r}
+thompsonBC$location<-"Thompson Rivers University, B.C."
+```
+
+Change columns to factors
+```{r}
+thompsonBC$gender<- as.factor(thompsonBC$Gender)
+thompsonBC$race<- as.factor(thompsonBC$`Ethnicity 2`)
+class(thompsonBC$gender)
+class(thompsonBC$race)
+```
+
+Cleaning columns; deleting redundant gender+ethnicity, delete extension hypothesis columns, renaming for consistency
+```{r}
+library(dplyr)
+thompsonBC<- thompsonBC %>% select(-c(`Gender 2`, Gender_n, Gender, Sex,`Ethnicity 2`, Ethnicity, Ethnicity_n, planning_1, planning_2, planning_3, planning_4, Planning_c, Planning_Sum, Pos_Reapp_c, Pos_Reapp_Sum, pos_reap_4, pos_reap_3, pos_reap_2, pos_reap_1, Perspective_c, Perspective_Sum, perspective_4, perspective_3, perspective_2, perspective_1, FSS_c, FSS_Sum, fss_13, fss_12, fss_11, fss_10, fss_9, fss_8, fss_7, fss_6, fss_5, fss_4, fss_3, fss_2, fss_1, CRA_c, HCRU_c, PSS_c, Age_c, SES_c, Include, pss_2_r, pss_3_r))
+colnames(thompsonBC)
+
+```
+
+
+
+Changing column names to match codebook
+```{r}
+install.packages("data.table")
+library(data.table)
+
+setnames(thompsonBC, old= c("Participant_ID", "Age", "Family_income", 
+"cra_1", "cra_2", "cra_3", "cra_4", "cra_5",  "cra_6", "cra_7", "cra_8", 
+"hcru_1", "hcru_2", "hcru_3", "hcru_4", "hcru_5", "hcru_6", 
+"cesd_1", "cesd_2", "cesd_3", "cesd_4", "cesd_5",  
+"pss_1", "pss_2", "pss_3", "pss_4", 
+"CRA_Mean", "HCRU_Mean", "CESD_Sum", "PSS_Mean", 
+"location", "gender", "race"), 
+new=c("subj", "age", "ses", "CRA1", "CRA2", "CRA3", "CRA4", "CRA5", "CRA6", "CRA7", "CRA8", 
+      "ERQ1", "ERQ2", "ERQ3", "ERQ4", "ERQ5", "ERQ6", 
+      "CESD-1", "CESD-2", "CESD-3", "CESD-4", "CESD-5", 
+      "PSS1", "PSS2", "PSS3", "PSS4", 
+      "averageCRA", "averageERQ", "sumCESD", "averagePSS", 
+      "location", "gender", "race"))
+```
+
+Reverse score PSS2 and PSS4; averages for PSS, CRA, ERQ, and CESD. 
+```{r}
+library(car)
+
+thompsonBC$PSS2<- car::recode(thompsonBC$PSS2, recodes =  "'1'=5; '2'=4; '3'=3; '4'=2; '5'=1")
+thompsonBC$PSS4<- car::recode(thompsonBC$PSS4, recodes =  "'1'=5; '2'=4; '3'=3; '4'=2; '5'=1")
+
+thompsonBC$averagePSS <- rowMeans(thompsonBC[23:26], na.rm=FALSE)
+
+thompsonBC$averageCRA <- rowMeans(thompsonBC[4:11], na.rm = FALSE)
+thompsonBC$averageERQ <- rowMeans(thompsonBC[12:17], na.rm=FALSE)
+thompsonBC$sumCESD <- rowSums(thompsonBC[18:22], na.rm=FALSE)
+```
+
+
+Export clean data to new csv
+```{r}
+library(tidyverse)
+
+write_csv(thompsonBC, "Troy Et Al replication/Emotions_data_final (3) (1).csv")
+```
+

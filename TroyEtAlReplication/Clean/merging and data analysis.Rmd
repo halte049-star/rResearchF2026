@@ -1,0 +1,63 @@
+---
+title: "Analysis"
+author: "Ayla Smailagic"
+date: "2026-12-08"
+output: html_document
+---
+
+```{r}
+library(readr)
+library(dplyr)
+library(readr)
+houghtonOne <- read_csv("TroyEtAlReplication/Clean/HoughtonOneClean.csv")
+houghtonDatThree <- read_csv("TroyEtAlReplication/Clean/houghtonThreeClean.csv")
+fairfieldDatThree <- read_csv("TroyEtAlReplication/Clean/fairfieldDatThree.csv")
+thompsonDat <- read_csv("TroyEtAlReplication/Clean/thompsonBCClean.csv")
+
+colnames(houghtonOne)[20] <- "CESD-1"
+colnames(houghtonOne)[21] <- "CESD-2"
+colnames(houghtonOne)[22] <- "CESD-3"
+colnames(houghtonOne)[23] <- "CESD-4"
+colnames(houghtonOne)[24] <- "CESD-5"
+```
+
+```{r}
+fairfieldDatThree$gender <- as.factor(fairfieldDatThree$gender)
+
+mergedDat <- full_join(thompsonDat, houghtonDatThree, by=NULL)
+mergedDat2 <- full_join(fairfieldDatThree, mergedDat, by = NULL)
+finalData <- full_join(mergedDat2, houghtonOne, by = NULL)
+```
+
+```{r}
+finalData$race_numeric <- NULL
+finalData$subj <- NULL
+finalData$ethnicity <- NULL
+```
+
+
+Steps:  
+1. calculate descriptive statistics (mean, SD, range)  
+
+```{r}
+mean(finalData$ses, na.rm=TRUE)
+sd(finalData$ses, na.rm=TRUE)
+
+
+```
+
+2. mean center all IVs (*CRA, SES, PSS(, HCRU, age*)) scale function  
+3. calculate regressions with and without covariates:  
+      lm(CES-D ~ PSS + CRA + SES + CRA*SES) 
+      CES-D ~ PSS + CRA + SES + CRA*SES + age  
+      CES-D ~ PSS + CRA + SES + CRA*SES + gender  
+      CES-D ~ PSS + CRA + SES + CRA*SES + race  
+      CES-D ~ PSS + CRA + SES + CRA*SES + HCRU  
+      CES-D ~ CRA + SES + CRA*SES  
+4. interpret regressions  
+   + check assumptions for linear regression  
+   + summarize regression outcomes  
+   + compare regressions
+5. correlate all variables  
+6. re-create interaction plot of CRA*SES on CES-D (controlling for PSS!) from paper  
+

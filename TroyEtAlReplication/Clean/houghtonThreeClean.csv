@@ -1,0 +1,87 @@
+"age","gender","race","ethnicity","ses","CRA1","CRA2","CRA3","CRA4","CRA5","CRA6","CRA7","CRA8","ERQ1","ERQ2","ERQ3","ERQ4","ERQ5","ERQ6","CESD-1","CESD-2","CESD-3","CESD-4","CESD-5","PSS1","PSS2","PSS3","PSS4","location","averageCRA","averageERQ","sumCESD","averagePSS"
+21,"Male","Asian or Pacific Islander","karen","2",7,5,6,4,5,4,5,4,5,4,5,4,5,6,1,2,0,0,0,1,5,2,4,"Houghton, MI",5,4.83333333333333,3,3
+23,"Male","prefer not to say","prefer not to say","1",4,4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,2,3,2,4,"Houghton, MI",4,4,5,2.75
+23,"Male","Asian or Pacific Islander","Karen",NA,3,5,5,4,5,4,4,5,5,5,6,4,5,5,2,2,1,0,0,2,3,3,3,"Houghton, MI",4.375,5,5,2.75
+19,"Female","Caucasian","Not Hispanic/Latino","5",6,5,6,6,7,5,6,6,7,7,7,6,6,6,0,1,1,0,1,4,3,3,4,"Houghton, MI",5.875,6.5,3,3.5
+20,"Female","Caucasian","Not Hispanic/Latino","7",5,5,5,5,5,6,5,5,5,4,4,5,5,4,1,2,2,1,2,4,3,3,2,"Houghton, MI",5.125,4.5,8,3
+19,"Female","Caucasian","Not Hispanic/Latino","10",4,5,3,3,5,3,5,4,6,6,3,5,5,5,2,0,3,2,2,4,4,2,2,"Houghton, MI",4,5,9,3
+19,"Male","Caucasian","Not Hispanic/Latino","11",4,5,5,5,5,5,4,5,3,6,5,5,5,5,0,1,0,0,1,2,3,3,4,"Houghton, MI",4.75,4.83333333333333,2,3
+19,"Male","Caucasian","Not Hispanic/Latino","8",2,3,3,3,4,4,3,4,4,5,5,5,5,5,1,1,1,0,0,2,4,3,3,"Houghton, MI",3.25,4.83333333333333,3,3
+19,"Female","Caucasian","Not Hispanic/Latino","11",7,3,5,5,7,3,2,5,7,6,3,7,5,6,0,1,0,1,0,3,2,1,2,"Houghton, MI",4.625,5.66666666666667,2,2
+21,"Male","Caucasian","Not Hispanic/Latino","11",6,6,5,5,6,6,5,6,5,5,6,5,5,6,0,1,0,0,0,4,1,4,5,"Houghton, MI",5.625,5.33333333333333,1,3.5
+21,"Male","Asian or Pacific Islander","Karen","3",7,7,7,7,7,7,7,7,7,7,7,7,7,7,1,2,1,0,0,2,2,4,4,"Houghton, MI",7,7,4,3
+19,"Female","Caucasian","Not Hispanic/Latino","7",6,6,4,5,7,6,6,6,7,6,5,5,6,6,1,2,1,1,1,2,2,3,3,"Houghton, MI",5.75,5.83333333333333,6,2.5
+20,"Female","Caucasian","Not Hispanic/Latino","8",5,5,4,5,6,6,6,5,4,5,4,5,5,5,2,1,1,2,2,4,3,3,1,"Houghton, MI",5.25,4.66666666666667,8,2.75
+19,"Female","Caucasian","Not Hispanic/Latino","12",4,3,2,3,6,4,2,5,5,3,3,6,5,3,0,0,0,1,0,1,2,5,4,"Houghton, MI",3.625,4.16666666666667,1,3
+26,"Male","Asian or Pacific Islander","Karen","1",6,6,6,6,6,5,4,6,6,6,6,7,6,6,1,1,1,0,0,2,2,3,4,"Houghton, MI",5.625,6.16666666666667,3,2.75
+20,"Male","Caucasian","Multiple ethnicities","12",6,6,6,6,6,6,6,6,3,3,3,3,3,3,1,2,1,0,0,3,2,3,3,"Houghton, MI",6,3,4,2.75
+20,"Male","Caucasian","Not Hispanic/Latino","6",7,4,4,5,5,4,5,5,5,5,5,5,5,5,0,3,1,0,2,2,2,3,3,"Houghton, MI",4.875,5,6,2.5
+19,"Male","Caucasian","Not Hispanic/Latino","8",6,6,6,6,6,6,6,6,6,6,6,6,6,6,1,2,0,0,3,3,2,4,3,"Houghton, MI",6,6,6,3
+24,"Female","Caucasian","Not Hispanic/Latino","5",2,5,5,3,7,4,5,3,4,4,5,5,3,3,2,1,3,0,3,5,4,3,1,"Houghton, MI",4.25,4,9,3.25
+20,"Female","Caucasian","Not Hispanic/Latino","5",5,3,4,3,5,5,4,5,4,4,5,4,5,4,1,2,1,2,1,4,3,1,2,"Houghton, MI",4.25,4.33333333333333,7,2.5
+20,"Female","Caucasian","Not Hispanic/Latino","7",4,3,3,4,6,5,6,5,5,4,4,5,4,4,2,1,2,0,3,4,4,3,2,"Houghton, MI",4.5,4.33333333333333,8,3.25
+19,"Female","Caucasian","Not Hispanic/Latino","4",4,3,5,5,4,4,4,5,5,4,5,4,4,4,1,1,1,0,2,4,3,2,2,"Houghton, MI",4.25,4.33333333333333,5,2.75
+20,"Male","Caucasian","Not Hispanic/Latino","2",5,5,4,5,5,5,5,5,6,5,4,5,5,5,1,1,1,0,1,2,2,2,3,"Houghton, MI",4.875,5,4,2.25
+22,"Female","Asian or Pacific Islander","Not Hispanic/Latino","1",7,4,1,4,4,5,5,4,7,7,6,6,4,7,0,1,0,NA,0,4,2,3,3,"Houghton, MI",4.25,6.16666666666667,NA,3
+25,"Female","Caucasian","Not Hispanic/Latino","4",5,3,3,3,5,7,6,5,4,3,3,5,5,5,2,3,0,1,1,2,1,4,4,"Houghton, MI",4.625,4.16666666666667,7,2.75
+30,"Male","Caucasian","Not Hispanic/Latino","3",5,7,7,6,6,7,7,7,7,7,7,7,7,7,0,2,0,0,0,2,4,2,4,"Houghton, MI",6.5,7,2,3
+18,"Female","Caucasian","Not Hispanic/Latino","11",7,7,7,7,7,7,7,7,7,7,7,7,7,7,2,2,2,1,2,2,1,5,4,"Houghton, MI",7,7,9,3
+20,"Female","Caucasian","Not Hispanic/Latino","10",6,6,3,5,5,7,5,5,7,7,3,6,4,5,1,0,1,1,0,4,2,2,2,"Houghton, MI",5.25,5.33333333333333,3,2.5
+19,"Female","Caucasian","Not Hispanic/Latino","12",2,2,2,2,3,3,1,2,2,2,2,2,1,2,3,2,3,3,3,3,4,1,3,"Houghton, MI",2.125,1.83333333333333,14,2.75
+19,"Male","Caucasian","Not Hispanic/Latino","12",5,4,4,3,5,4,5,4,3,3,6,7,3,2,1,2,1,0,3,3,3,2,4,"Houghton, MI",4.25,4,7,3
+22,"Male","Caucasian","Not Hispanic/Latino","10",4,4,4,4,6,6,4,4,3,3,4,4,4,4,0,0,0,0,0,2,1,4,2,"Houghton, MI",4.5,3.66666666666667,0,2.25
+23,"Female","Caucasian","Not Hispanic/Latino","3",3,2,3,3,4,2,4,3,3,3,5,2,3,3,2,2,2,2,2,4,3,3,1,"Houghton, MI",3,3.16666666666667,10,2.75
+20,"Male","Caucasian","Not Hispanic/Latino","11",7,7,7,7,7,7,7,7,7,7,7,7,4,4,1,0,0,0,1,3,1,3,4,"Houghton, MI",7,6,2,2.75
+20,"Male","Caucasian","Not Hispanic/Latino","11",7,5,6,7,7,5,4,6,5,5,5,4,3,5,0,1,0,0,0,2,2,3,4,"Houghton, MI",5.875,4.5,1,2.75
+18,"Male","Caucasian","Not Hispanic/Latino","1",7,6,6,7,3,6,7,3,3,3,6,5,6,5,0,0,1,0,0,2,1,3,4,"Houghton, MI",5.625,4.66666666666667,1,2.5
+21,"Female","Caucasian","Not Hispanic/Latino","9",5,6,5,5,5,3,5,4,6,6,4,4,5,5,1,1,2,2,1,3,3,4,3,"Houghton, MI",4.75,5,7,3.25
+21,"Female","Asian or Pacific Islander","prefer not to say","1",5,5,5,5,5,5,5,5,6,7,4,5,7,6,1,3,1,1,1,2,3,2,3,"Houghton, MI",5,5.83333333333333,7,2.5
+27,"Male","Caucasian","Not Hispanic/Latino","6",6,6,6,6,6,6,6,6,5,5,7,6,5,6,0,2,0,0,0,2,1,5,3,"Houghton, MI",6,5.66666666666667,2,2.75
+21,"Male","Caucasian","Not Hispanic/Latino","7",4,3,2,3,4,4,6,4,5,6,5,5,4,4,1,0,1,0,0,4,3,4,2,"Houghton, MI",3.75,4.83333333333333,2,3.25
+19,"Female","Caucasian","Not Hispanic/Latino","8",6,6,1,5,6,4,5,5,4,4,5,5,5,5,0,1,1,0,1,2,2,3,3,"Houghton, MI",4.75,4.66666666666667,3,2.5
+18,"Female","Caucasian","Hispanic/Latino","4",2,5,3,5,3,6,2,2,5,6,5,3,5,3,3,2,2,3,2,2,4,2,1,"Houghton, MI",3.5,4.5,12,2.25
+33,"Male","Caucasian","Not Hispanic/Latino","8",6,6,5,5,4,6,5,4,5,5,4,4,6,5,1,0,0,0,1,2,2,4,5,"Houghton, MI",5.125,4.83333333333333,2,3.25
+24,"Female","Asian or Pacific Islander","Not Hispanic/Latino","8",2,4,6,4,5,2,6,6,6,6,6,6,6,6,1,2,0,1,0,2,3,4,5,"Houghton, MI",4.375,6,4,3.5
+20,"Female","Caucasian","Not Hispanic/Latino","10",5,5,5,5,6,5,4,6,5,4,3,5,4,4,2,3,2,2,2,4,4,3,1,"Houghton, MI",5.125,4.16666666666667,11,3
+21,"Male","Caucasian","Not Hispanic/Latino","5",6,4,3,4,5,4,2,4,4,2,2,5,3,3,0,1,0,0,1,3,3,2,3,"Houghton, MI",4,3.16666666666667,2,2.75
+21,"Female","Caucasian","Not Hispanic/Latino","1",7,5,3,3,5,1,5,6,7,7,3,5,3,2,1,0,1,1,2,5,1,4,3,"Houghton, MI",4.375,4.5,5,3.25
+21,"Male","Caucasian","Not Hispanic/Latino","3",4,3,4,5,6,4,6,5,5,6,5,5,3,3,1,0,0,0,1,4,2,3,4,"Houghton, MI",4.625,4.5,2,3.25
+21,"Male","Caucasian","Hispanic/Latino","11",7,7,4,6,5,6,7,5,4,7,5,5,6,7,2,1,2,0,2,3,2,4,3,"Houghton, MI",5.875,5.66666666666667,7,3
+21,"Male","Caucasian","Hispanic/Latino","3",6,3,2,2,3,3,3,4,3,4,4,4,3,3,0,3,1,1,0,4,3,3,2,"Houghton, MI",3.25,3.5,5,3
+20,"Female","Caucasian","Not Hispanic/Latino","11",5,6,4,6,5,5,6,5,5,5,3,6,5,6,0,1,0,1,0,3,2,4,3,"Houghton, MI",5.25,5,2,3
+19,"Female","Caucasian","Not Hispanic/Latino","6",3,3,4,4,4,3,2,4,4,5,2,4,6,3,2,3,1,2,3,5,5,1,1,"Houghton, MI",3.375,4,11,3
+19,"Female","Caucasian","Not Hispanic/Latino","4",4,4,3,4,4,4,4,4,5,5,4,5,5,4,0,2,0,0,0,4,3,2,2,"Houghton, MI",3.875,4.66666666666667,2,2.75
+20,"Female","Caucasian","Not Hispanic/Latino","5",6,4,3,4,5,6,6,5,6,4,4,4,4,4,0,1,2,2,1,3,3,4,3,"Houghton, MI",4.875,4.33333333333333,6,3.25
+22,"Female","Caucasian","Not Hispanic/Latino","4",7,6,6,6,7,7,6,7,7,6,6,7,7,6,1,2,2,0,1,3,2,2,4,"Houghton, MI",6.5,6.5,6,2.75
+23,"Male","Caucasian","Not Hispanic/Latino","4",7,3,4,4,4,5,7,5,5,3,5,5,6,6,2,0,0,0,0,3,2,3,4,"Houghton, MI",4.875,5,2,3
+23,"Female","Caucasian","Not Hispanic/Latino","5",5,5,6,5,6,6,5,5,6,5,5,5,5,5,1,2,2,0,2,4,2,3,3,"Houghton, MI",5.375,5.16666666666667,7,3
+51,"Female","Caucasian","Not Hispanic/Latino","11",7,6,7,6,7,7,6,7,7,7,6,7,6,6,1,0,0,0,0,2,2,3,5,"Houghton, MI",6.625,6.5,1,3
+25,"Male","Multiple races","Multiple ethnicities","9",6,4,5,5,6,5,6,6,4,4,6,4,5,4,0,0,1,0,0,2,1,4,4,"Houghton, MI",5.375,4.5,1,2.75
+20,"Female","Multiple races","Multiple ethnicities","12",2,2,2,3,3,6,4,3,4,5,3,4,4,5,1,0,2,1,2,5,2,3,2,"Houghton, MI",3.125,4.16666666666667,6,3
+24,"Female","Caucasian","Not Hispanic/Latino","10",6,2,3,3,2,3,5,4,5,3,3,4,4,3,1,0,2,1,1,3,3,2,4,"Houghton, MI",3.5,3.66666666666667,5,3
+26,"Female","prefer not to say","prefer not to say",NA,7,6,6,4,5,6,6,7,7,3,3,6,6,7,2,0,2,3,3,5,3,4,3,"Houghton, MI",5.875,5.33333333333333,10,3.75
+24,"Female","Caucasian","Not Hispanic/Latino","4",7,5,6,5,5,5,6,6,6,6,4,6,6,5,1,1,1,0,2,3,2,3,3,"Houghton, MI",5.625,5.5,5,2.75
+21,"Male","Caucasian","Not Hispanic/Latino","9",5,4,5,4,5,5,6,5,5,5,7,5,5,5,1,1,0,0,1,3,1,2,4,"Houghton, MI",4.875,5.33333333333333,3,2.5
+NA,"Female","Asian or Pacific Islander","Not Hispanic/Latino","1",3,1,2,6,7,7,3,7,7,6,7,5,6,6,2,0,0,0,0,3,2,3,1,"Houghton, MI",4.5,6.16666666666667,2,2.25
+20,"Male","Caucasian","Multiple ethnicities","11",6,7,5,7,7,7,7,7,7,7,5,7,7,7,1,1,0,0,0,3,3,3,3,"Houghton, MI",6.625,6.66666666666667,2,3
+20,"Male","Caucasian","Not Hispanic/Latino","9",6,5,5,5,4,6,5,5,5,4,5,5,6,5,1,0,1,0,1,2,2,3,4,"Houghton, MI",5.125,5,3,2.75
+20,"Male","Caucasian","Hispanic/Latino","8",6,3,5,5,5,5,6,5,5,5,5,5,5,5,1,1,2,0,2,3,2,2,5,"Houghton, MI",5,5,6,3
+22,"Female","Caucasian","Not Hispanic/Latino","5",3,4,3,4,5,4,4,4,5,5,6,2,4,4,1,2,2,0,1,3,3,3,2,"Houghton, MI",3.875,4.33333333333333,6,2.75
+20,"Male","Caucasian","Multiple ethnicities","1",6,7,6,4,5,3,6,5,6,6,6,5,6,5,0,1,2,0,0,5,3,1,1,"Houghton, MI",5.25,5.66666666666667,3,2.5
+38,"Female","Caucasian","Not Hispanic/Latino","2",7,6,7,6,6,6,7,6,2,2,7,6,7,7,2,2,2,1,2,4,4,3,1,"Houghton, MI",6.375,5.16666666666667,9,3
+20,"Male","Caucasian","Not Hispanic/Latino","11",6,3,5,5,5,3,6,5,4,6,3,4,5,5,2,2,1,0,1,2,1,3,2,"Houghton, MI",4.75,4.5,6,2
+25,"Female","Caucasian","Not Hispanic/Latino","10",2,3,2,2,5,2,4,3,5,4,2,3,3,3,1,1,0,1,0,3,3,4,4,"Houghton, MI",2.875,3.33333333333333,3,3.5
+40,"Female","Caucasian","Not Hispanic/Latino","10",5,6,5,6,6,6,6,6,6,6,6,6,6,6,1,1,0,0,1,3,2,4,2,"Houghton, MI",5.75,6,3,2.75
+40,"Female","Caucasian","Not Hispanic/Latino","10",5,6,5,6,6,6,6,6,6,6,6,6,6,6,1,1,0,0,1,3,2,4,2,"Houghton, MI",5.75,6,3,2.75
+46,"Female","Caucasian","Not Hispanic/Latino",NA,4,5,3,3,7,5,7,6,5,6,4,6,6,5,2,0,3,0,2,3,2,4,2,"Houghton, MI",5,5.33333333333333,7,2.75
+20,"Male","Caucasian","Not Hispanic/Latino","11",6,2,4,1,5,4,7,2,1,2,7,4,4,4,0,2,1,0,0,2,2,4,4,"Houghton, MI",3.875,3.66666666666667,3,3
+36,"Female","Caucasian","Not Hispanic/Latino","8",3,3,5,4,4,4,5,5,5,4,5,5,5,5,1,1,1,1,1,4,3,2,2,"Houghton, MI",4.125,4.83333333333333,5,2.75
+23,"Female","Asian or Pacific Islander","prefer not to say","4",6,6,6,5,6,6,6,6,6,6,7,7,7,6,0,0,0,0,0,3,3,4,3,"Houghton, MI",5.875,6.5,0,3.25
+29,"Female","Caucasian","Not Hispanic/Latino","10",6,3,4,3,5,5,3,6,5,3,3,6,3,5,0,1,0,2,0,1,1,5,5,"Houghton, MI",4.375,4.16666666666667,3,3
+23,"Female","Asian or Pacific Islander","Not Hispanic/Latino","3",5,4,3,5,5,5,5,5,5,6,6,5,5,5,0,0,0,0,0,4,3,3,4,"Houghton, MI",4.625,5.33333333333333,0,3.5
+19,"Female","Caucasian","Not Hispanic/Latino","4",6,6,7,7,5,5,7,5,7,7,6,7,6,6,0,2,0,0,2,3,2,4,4,"Houghton, MI",6,6.5,4,3.25
+38,"Female","Caucasian","Not Hispanic/Latino","7",5,5,6,6,5,6,6,5,6,6,6,5,6,6,1,2,2,0,0,4,1,3,4,"Houghton, MI",5.5,5.83333333333333,5,3
+31,"Female","Caucasian","Not Hispanic/Latino","10",4,5,5,6,4,4,4,4,5,5,4,5,5,4,1,2,1,1,1,2,1,3,3,"Houghton, MI",4.5,4.66666666666667,6,2.25
+19,"Female","Caucasian","Not Hispanic/Latino","8",6,6,5,5,6,6,7,6,7,7,7,7,7,7,2,3,2,3,3,4,3,3,2,"Houghton, MI",5.875,7,13,3
+20,"Male","Caucasian","Not Hispanic/Latino","11",5,3,2,4,6,6,5,6,6,2,3,5,4,5,2,1,1,0,1,3,3,3,1,"Houghton, MI",4.625,4.16666666666667,5,2.5
+22,"Male","Caucasian","Not Hispanic/Latino","10",7,6,6,5,7,6,7,5,7,5,4,6,3,3,1,1,1,0,0,4,1,4,3,"Houghton, MI",6.125,4.66666666666667,3,3

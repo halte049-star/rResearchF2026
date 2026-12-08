@@ -1,0 +1,89 @@
+---
+title: "Data cleaning"
+author: "Ayla Smailagic"
+date: "2026-12-01"
+output: html_document
+---
+
+```{r}
+library(readxl)
+houghtonDat <- read_excel("C:/Users/Ayla/Downloads/Raw Data- anonymized.xlsx")
+```
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+colnames(houghtonDat) [1]<-"age"
+colnames(houghtonDat) [2]<-"gender"
+houghtonDat$location <- "Houghton, MI"
+colnames(houghtonDat) [3]<-"race"
+colnames(houghtonDat) [4]<-"ethnicity"
+colnames(houghtonDat) [5]<-"ses"
+
+colnames(houghtonDat) [6]<-"CRA1"
+colnames(houghtonDat) [7]<-"CRA2"
+colnames(houghtonDat) [8]<-"CRA3"
+colnames(houghtonDat) [9]<-"CRA4"
+colnames(houghtonDat) [10]<-"CRA5"
+colnames(houghtonDat) [11]<-"CRA6"
+colnames(houghtonDat) [12]<-"CRA7"
+colnames(houghtonDat) [13]<-"CRA8"
+
+colnames(houghtonDat) [14]<-"ERQ1"
+colnames(houghtonDat) [15]<-"ERQ2"
+colnames(houghtonDat) [16]<-"ERQ3"
+colnames(houghtonDat) [17]<-"ERQ4"
+colnames(houghtonDat) [18]<-"ERQ5"
+colnames(houghtonDat) [19]<-"ERQ6"
+
+colnames(houghtonDat) [20]<-"CESD-1"
+colnames(houghtonDat) [21]<-"CESD-2"
+colnames(houghtonDat) [22]<-"CESD-3"
+colnames(houghtonDat) [23]<-"CESD-4"
+colnames(houghtonDat) [24]<-"CESD-5"
+
+colnames(houghtonDat) [25]<-"PSS1"
+colnames(houghtonDat) [26]<-"PSS2"
+colnames(houghtonDat) [27]<-"PSS3"
+colnames(houghtonDat) [28]<-"PSS4"
+```
+
+```{r}
+houghtonDat$`Think about how happy you feel`<-NULL
+houghtonDat$`Think about how strong you feel`<-NULL
+houghtonDat$`Think "I am achieving everything"`<-NULL
+houghtonDat$`Think "I am living up to my potential"`<-NULL
+```
+
+```{r}
+class(houghtonDat$gender)
+houghtonDat$gender <- as.factor(houghtonDat$gender)
+houghtonDat$race <- as.factor(houghtonDat$race)
+```
+
+```{r}
+houghtonDat$ses <- as.factor(houghtonDat$ses)
+levels(houghtonDat$ses) <- c(1, 2, 11, 3, 4, 5, 6, 7, 8, 9, 10, 1, 12)
+levels(houghtonDat$ses)
+```
+
+```{r}
+houghtonDat$averageCRA <- rowMeans(houghtonDat[6:13], na.rm = FALSE)
+houghtonDat$averageERQ <- rowMeans(houghtonDat[14:19], na.rm=FALSE)
+houghtonDat$sumCESD <- rowSums(houghtonDat[20:24], na.rm=FALSE)
+```
+
+```{r}
+library(car)
+
+houghtonDat$PSS2 <- car::recode(houghtonDat$PSS2, recodes = "'1'=5; '2'=4; '3'=3; '4'=2; '5'=1")
+houghtonDat$PSS4 <- car::recode(houghtonDat$PSS4, recodes = "'1'=5; '2'=4; '3'=3; '4'=2; '5'=1")
+houghtonDat$averagePSS <- rowMeans(houghtonDat[25:28], na.rm=FALSE)
+```
+
+```{r}
+houghtonDat2 <- houghtonDat[,c(29, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 30, 14, 15, 16, 17, 18, 19, 31, 20, 21, 22, 23, 24, 32, 25, 26, 27, 28, 33)]
+```
+

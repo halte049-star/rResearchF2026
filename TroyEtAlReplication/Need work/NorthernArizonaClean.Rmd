@@ -1,0 +1,32 @@
+---
+title: "Clean2"
+author: "Ashley_Halterman"
+date: "2026-12-02"
+output: html_document
+---
+```{r}
+View(PomonaCollegeClean)
+library(readr)
+PomonaCollegeClean <- read_csv("TroyEtAlReplication/PomonaCollegeClean.csv",  na = "NA")
+```
+
+```{r}
+PomonaCollegeClean$location<- "Pomona College"
+```
+
+Rename columns
+```{r}
+setnames(PomonaCollegeClean, old= c("Q2", "Q3", "Q5", "Q6", "Q8_1", "Q8_2","Q8_3","Q8_4","Q8_5", "Q8_6", "Q8_7", "Q8_8", "Q12_1", "Q12_2","Q12_3","Q12_4", "Q10_1", "Q10_2", "Q10_3", "Q10_4", "Q10_5",), 
+new=c("age", "gender", "ethnicity", "ses", "CRA1", "CRA2", "CRA3", "CRA4", "CRA5", "CRA6", "CRA7", "CRA8", "PSS1", "PSS2", "PSS3", "PSS4", "CESD-1", "CESD-2", "CESD-3", "CESD-4", "CESD-5"))
+```
+
+
+
+Remove unnecessary columns/data.
+```{r}
+PomonaCollegeClean<- PomonaCollegeClean[-c(1, 2), ]
+
+
+"Progress", "Duration (in seconds)", "Finished", "DistributionChannel", "UserLanguage", "Q3_7_TEXT", "Q5_7_TEXT"
+```
+

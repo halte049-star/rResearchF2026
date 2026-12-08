@@ -53,7 +53,7 @@ smh |> summarize(meanCortisol= mean(cortisolLevel), medianCortisol= median(corti
 ```
 
 ```{r}
-summary(is.na(smh$sleepQuality))
+ summary(is.na(smh$sleepQuality))
 class(smh$sleepQuality)
 levels(smh$sleepQuality)
 summary(is.na(smh$sleepQuality))
