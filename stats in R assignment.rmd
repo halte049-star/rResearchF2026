@@ -6,12 +6,61 @@ output: html_document
 ---
 
 1. Open the diamonds dataset from ggplot2.  
+```{r}
+library(ggplot2)
+data("diamonds")
+```
 
 2. Run a correlation between the x and y variables. What do you notice? 
+```{r}
+cor.test(diamonds$price, diamonds$carat)
+##There is a strong positive correlation (0.92 is extremely close to 1)
+```
+
 3. What is the correlation between price and carat?
+```{r}
+##As the carat size increases, the price increases with it.
+```
+
 4. Create a linear model predicting price from table. What is the coefficient for table? 
+```{r}
+ggplot(diamonds, aes(price, carat))+geom_point()+geom_smooth(method="lm")
+```
+
 5. Run a regression and an Anova predicting price from color. What do you notice about the two types of output? 
+```{r}
+priceColorlm<- lm(price ~ color, data=diamonds)
+summary(priceColorlm)
+priceColorAov<- aov(price~ color, data=diamonds)
+summary(priceColorAov)
+
+##Both the regression and ANOVA result in the same F-statistic and p-value. They both say similar things but the correlation has added data, specifically R-squared which shows there's more to the data than just the p-value, specifically that only about 3.1% of the price variance comes soley from color. 
+```
+
 6. Run a t test to determine if "D" color diamonds are more expensive than "E" color diamonds. 
+```{r}
+library(tidyverse)
+colorDE<- diamonds |> filter(color=="D" | color=="E")
+summary(colorDE)
+t.test(price~ color, data=colorDE, alternative="greater")
+```
+
 7. Open the warpbreaks dataset. What test would you use to determine the correlation between wool type and breaks?
+```{r}
+data("warpbreaks")
+##I would run 
+```
+
 8. What is the correlation between wool type and breaks? 
-9. A student has a 35 question, multiple choice test. Each question has 4 choices. If they answered 17 questions correctly, did their responses differ from chance?  
+```{r}
+library(ltm)
+biserial.cor(warpbreaks$breaks, warpbreaks$wool)
+##There is a weak positive correlation r = 0.22 between wool types and breaks.
+```
+
+9. A student has a 35 question, multiple choice test. Each question has 4 choices. If they answered 17 questions correctly, did their responses differ from chance? 
+```{r}
+binom.test(17, 35, .25)
+##Yes, their responses differed from chance. The student has a 48% probability of success, which is higher than the true probability of success (25%). 
+```
+
