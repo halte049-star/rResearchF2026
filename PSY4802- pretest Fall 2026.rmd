@@ -1,6 +1,10 @@
 ---
 title: "PSY 4802- Pretest Fall 2026"
+<<<<<<< HEAD
 author: "Ashley Halterman"
+=======
+author: "YOUR NAME HERE"
+>>>>>>> 401a317ba67b166c4fd833e96a0f60cdffec36df
 date: "2026-09-15"
 output: html_document
 ---
